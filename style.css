@@ -10,9 +10,10 @@ body {
 
 /* Header */
 header {
-    background-color:darkblue;
+    background-color:rosybrown;
     color: white;
-    padding: 20px 0;
+    padding: 20px ;
+    border-radius: 100px;
     text-align: left;
 }
 #info{
@@ -63,14 +64,31 @@ section p {
     margin: 10px 0 20px;
     border-radius: 10px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-}
 
-/* Form styling */
+}
+#projects{
+    background-color: rosybrown;
+    border-radius: 30px;
+    
+}
+#projects p{
+    color: white;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 100px;
+    inline-size: 1000px;
+    text-align: center;
+}
+#projects p:hover{
+    background-color: whitesmoke;
+    color: black;
+} 
+
+
 form {
     background: white;
     padding: 20px;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 12px ;
     max-width: 400px;
 }
 
@@ -83,6 +101,8 @@ input, textarea {
     font-size: 15px;
 }
 
+
+
 button {
     padding: 10px 20px;
     background-color: #333;
@@ -94,13 +114,16 @@ button {
 }
 
 button:hover {
-    background-color: #555;
+    background-color: whitesmoke;
+    color: black;
 }
 
 /* Footer */
 footer {
+
     text-align: center;
-    background-color: #333;
+    background-color: rosybrown;
+    border-radius: 100px;
     color: white;
     padding: 15px 0;
     margin-top: 40px;
